@@ -1,0 +1,40 @@
+========== PARKING REPORT ==========
+Total: 4 | Accepted: 4 | Rejected: 0
+Cars: 2, Bikes: 1, Vans: 1
+Parked Vehicle Log:
+  Vehicle #1 -> Type: C | Category: S | Zone: B
+  Vehicle #2 -> Type: B | Category: S | Zone: B
+  Vehicle #3 -> Type: V | Category: S | Zone: C
+  Vehicle #4 -> Type: C | Category: G | Zone: C
+================================
+
+========== PARKING REPORT ==========
+Total: 12 | Accepted: 11 | Rejected: 1
+Cars: 0, Bikes: 2, Vans: 9
+Parked Vehicle Log:
+  Vehicle #1 -> Type: V | Category: S | Zone: C
+  Vehicle #2 -> Type: V | Category: F | Zone: A
+  Vehicle #3 -> Type: V | Category: G | Zone: C
+  Vehicle #4 -> Type: V | Category: S | Zone: C
+  Vehicle #5 -> Type: V | Category: F | Zone: A
+  Vehicle #6 -> Type: V | Category: S | Zone: C
+  Vehicle #7 -> Type: B | Category: S | Zone: B
+  Vehicle #8 -> Type: V | Category: S | Zone: C
+  Vehicle #9 -> Type: V | Category: S | Zone: C
+  Vehicle #10 -> Type: V | Category: S | Zone: C
+  Vehicle #11 -> Type: B | Category: G | Zone: C
+================================
+
+========== PARKING REPORT ==========
+Total: 8 | Accepted: 7 | Rejected: 1
+Cars: 4, Bikes: 1, Vans: 2
+Parked Vehicle Log:
+  Vehicle #1 -> Type: C | Category: F | Zone: A
+  Vehicle #2 -> Type: V | Category: S | Zone: C
+  Vehicle #3 -> Type: C | Category: S | Zone: B
+  Vehicle #4 -> Type: B | Category: G | Zone: C
+  Vehicle #5 -> Type: V | Category: F | Zone: A
+  Vehicle #7 -> Type: C | Category: G | Zone: C
+  Vehicle #8 -> Type: C | Category: S | Zone: B
+================================
+
